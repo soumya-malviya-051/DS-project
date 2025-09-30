@@ -1,0 +1,72 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Data directories
+data/*
+!data/*/
+!data/*/.gitkeep
+!data/documents/attentionisallyouneed.pdf
+data/diss.db
+data/indexes/*
+!data/indexes/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Virtual environment
+venv/
+ENV/
+
+# Logs
+*.log
+document_processing.log
+diss.log
+*.log.*
+
+# PID files
+.diss.pid
+
+# Database files
+*.db
+*.sqlite3
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Test files
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Temporary files
+*.bak
+*.tmp
+
